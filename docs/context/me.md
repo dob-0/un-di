@@ -47,7 +47,7 @@ Repo: `dob-0/di.iiii` on GitHub. Running since 2022.
 - `Yokozo` — 3D-printed sculpture exhibition with light/laser takeover
 - `techno_sapiens` — sound and light performance in a train station tunnel exploring the clash between the "techno generation" and those encountering digital realities for the first time (Gyumri, Armenia)
 
-**Collaborators and institutions:** UNICEF, Goethe Institute Yerevan, NPAK (Armenian Center for Contemporary Experimental Art), TUMO, EIF, XR Hub Bavaria, Hochx Theater Munich, SPIELART Contemporary Theater Festival, Public Television of Armenia, Academy of Fine Arts Munich, Hayfilm Cluster, Hosq.co.
+**Collaborators and institutions:** UNICEF, Goethe Institute Yerevan, NPAK (Armenian Center for Contemporary Experimental Art), TUMO, EIF, XR Hub Bavaria, Hochx Theater Munich, SPIELART Contemporary Theater Festival, Public Television of Armenia, Academy of Fine Arts Munich, a club venue, Hosq.co.
 
 Stack:
 - Frontend: React + Three.js / React Three Fiber, Vite, port 5173

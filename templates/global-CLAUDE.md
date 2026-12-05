@@ -80,7 +80,7 @@ don't reach for them). Since 2026-08-11 a llama.cpp stack exists at `~/llm` (`ll
 port 8090) — for offline or explicitly-requested single-shot work ONLY. Never propose it to
 save API cost, never use it for agentic coding, never make anything reliable depend on it:
 this desktop goes offline, so a local-only fallback is the least available thing in the
-stack. Details: auto-memory `project_local_llm_aylmo`.
+stack. Details: auto-memory `project_local_llm_<machine>`.
 
 **If the user's message is a single word, a greeting, or otherwise lacks a concrete, specific
 task, do not call any tool. Ask exactly one clarifying question instead.**

@@ -9,7 +9,7 @@ Key collaborators and institutions. Useful context for proposals, grant applicat
 | **NPAK** — Armenian Center for Contemporary Experimental Art | Yerevan | OUT, f3 3d 6ack, Yokozo |
 | **TUMO** | Yerevan | ai.sd installation |
 | **EIF** — Enterprise Incubator Foundation | Yerevan / Gyumri | Engineering City, Gyumri Game Conference |
-| **Hayfilm Cluster** | Yerevan | Live A/V base, МОCT club nights, Yokozo |
+| **A club venue** | Yerevan | Live A/V base, club nights, Yokozo |
 | **Hosq.co** | Yerevan | Audio-visual sessions, experimental happenings, State Philharmonia |
 | **Public Television Company of Armenia** | Yerevan | alter ego TV show |
 | **DDD Kunsthous** | Yerevan | di.ex: no_map (taking space exhibition) |
