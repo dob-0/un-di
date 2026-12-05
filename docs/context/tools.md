@@ -12,7 +12,7 @@ Real-time AV programming environment. Used for:
 - Interactive installations (body tracking, depth sensors, computer vision input)
 - Bridging physical sensors to visual output
 
-In the practice: central to most live A/V work (hayfilm cluster, hosq.co sessions, WIDS, Engineering City). The tool that makes physical systems speak to digital environments in real time.
+In the practice: central to most live A/V work (a club venue, hosq.co sessions, WIDS, Engineering City). The tool that makes physical systems speak to digital environments in real time.
 
 ## Blender
 
@@ -27,7 +27,7 @@ In the practice: the authoring tool for 3D assets that eventually live inside di
 ## Resolume
 
 VJ software for live video performance and projection mapping. Used for:
-- Building mapping (video projection onto architecture — Engineering City, hayfilm cluster)
+- Building mapping (video projection onto architecture — Engineering City, a club venue)
 - Stage projection and visual design for performances
 - Live mixing of generative video content
 - Multi-output projection setups
