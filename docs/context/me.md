@@ -24,7 +24,7 @@ Repo: `dob-0/di.iiii` on GitHub. Running since 2022.
 
 **What it is:** An open-source platform for public spaces on the open web — make a space, hand out the address; a link while it runs, a file when it ends, supporting live processes across XR platforms and physical infrastructure. It is the software infrastructure behind a practice that produces real-world installations, performances, and events.
 
-**The practice behind it:** di.i has produced work across Armenia (Yerevan, Gyumri) and Germany (Munich) since 2020. The recurring themes are:
+**The practice behind it:** di.i has produced work across Armenia (Yerevan, Gyumri) and Germany (Munich) since 2021, when it began with the technoSapiens installation in Gyumri; it was founded officially in 2022. The recurring themes are:
 - Physical-digital hybridity — installations where projections respond to physical space and bodies
 - Body/human tracking — depth sensors, computer vision, motion tracking as artistic material
 - Cultural memory and identity — Armenian communal life, borders, language, collective reflection
